@@ -1,0 +1,76 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio Generator — Live</title>
+  <link href="./style.css"  rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <div class="panel">
+      <h2>Portfolio Generator</h2>
+      <label>Name</label>
+      <input id="name" type="text" placeholder="Your full name" value="Jane Developer" />
+      <label>Role / Title</label>
+      <input id="role" type="text" placeholder="Frontend Developer" value="Frontend Developer" />
+      <label>Short bio</label>
+      <textarea id="bio">I build clean, accessible web apps and delightful user experiences.</textarea><div style="display:flex;gap:8px;margin-top:10px">
+    <button id="update">Update preview</button>
+    <button id="download" class="muted-btn">Download HTML</button>
+  </div>
+
+  <h2 style="margin-top:16px">Projects</h2>
+  <label>Project title</label>
+  <input id="proj-title" type="text" placeholder="Project name" />
+  <label>Project description</label>
+  <input id="proj-desc" type="text" placeholder="Short description" />
+  <label>Project link (optional)</label>
+  <input id="proj-link" type="url" placeholder="https://..." />
+  <div style="display:flex;gap:8px;margin-top:8px">
+    <button id="add-project">Add project</button>
+    <button id="clear-projects" class="muted-btn">Clear all</button>
+  </div>
+  <div class="projects-list" id="projects-list"></div>
+
+  <h2 style="margin-top:12px">Style</h2>
+  <label>Accent color</label>
+  <input id="accent" type="color" value="#0ea5a4" />
+  <label>Theme</label>
+  <select id="theme-select">
+    <option value="dark">Dark</option>
+    <option value="light">Light</option>
+  </select>
+</div>
+
+<div class="preview" id="preview">
+  <section class="hero">
+    <div class="avatar" id="avatar">JD</div>
+    <div>
+      <h1 class="name" id="pname">Jane Developer</h1>
+      <div class="role" id="prole">Frontend Developer</div>
+      <div class="bio" id="pbio">I build clean, accessible web apps and delightful user experiences.</div>
+    </div>
+  </section>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Projects</h3>
+      <div class="project-grid" id="project-grid">
+        <!-- projects injected here -->
+      </div>
+    </div>
+    <div class="card">
+      <h3>Contact</h3>
+      <div class="contact">Email: <span id="email">you@domain.com</span><br/>Location: Remote</div>
+    </div>
+  </div>
+
+  <footer class="contact">Built with the Portfolio Generator • Edit fields on the left to update live</footer>
+</div>
+
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
